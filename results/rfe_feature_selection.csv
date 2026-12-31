@@ -1,0 +1,35 @@
+Fitur,Ranking RFE,Status,Terpilih
+num__age,1,Terpilih,1
+num__balance,1,Terpilih,1
+num__pdays,1,Terpilih,1
+num__previous,1,Terpilih,1
+num__never_contacted_before,1,Terpilih,1
+cat__job_admin.,1,Terpilih,1
+cat__job_blue-collar,1,Terpilih,1
+cat__job_management,1,Terpilih,1
+cat__job_retired,1,Terpilih,1
+cat__job_student,1,Terpilih,1
+cat__job_technician,1,Terpilih,1
+cat__marital_divorced,1,Terpilih,1
+cat__marital_married,1,Terpilih,1
+cat__marital_single,1,Terpilih,1
+cat__education_primary,1,Terpilih,1
+cat__education_secondary,1,Terpilih,1
+cat__education_tertiary,1,Terpilih,1
+cat__housing_no,1,Terpilih,1
+cat__housing_yes,1,Terpilih,1
+cat__loan_no,1,Terpilih,1
+cat__loan_yes,1,Terpilih,1
+cat__poutcome_failure,1,Terpilih,1
+cat__poutcome_success,1,Terpilih,1
+cat__poutcome_unknown,1,Terpilih,1
+cat__job_unknown,6,Tidak Terpilih,0
+cat__default_no,6,Tidak Terpilih,0
+cat__job_housemaid,5,Tidak Terpilih,0
+cat__job_unemployed,5,Tidak Terpilih,0
+cat__job_entrepreneur,4,Tidak Terpilih,0
+cat__job_self-employed,4,Tidak Terpilih,0
+cat__education_unknown,3,Tidak Terpilih,0
+cat__default_yes,3,Tidak Terpilih,0
+cat__job_services,2,Tidak Terpilih,0
+cat__poutcome_other,2,Tidak Terpilih,0
