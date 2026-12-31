@@ -16,11 +16,15 @@ Proyek Capstone Data Mining end-to-end untuk memprediksi apakah nasabah akan ber
 ## Struktur repositori
 
 ```text
+
 capstone-bank-marketing/
+│
 ├── dataset/
 │   └── README.md
+│
 ├── notebooks/
 │   └── capstone_bank_marketing.ipynb
+│
 ├── src/
 │   ├── preprocessing.py
 │   ├── feature_selection.py
@@ -28,16 +32,22 @@ capstone-bank-marketing/
 │   ├── evaluation.py
 │   ├── prediction.py
 │   └── train.py
+│
 ├── models/
-│   └── README.md
+│   ├── README.md
+│   └── bank_marketing_rf_bundle.joblib
+│
 ├── results/
 │   ├── rfe_feature_selection.csv
 │   ├── model_evaluation.csv
 │   ├── confusion_matrix.csv
 │   ├── feature_importance.csv
 │   └── deployment_prediction_demo.csv
+│
+├── .gitignore
 ├── requirements.txt
 └── README.md
+
 ```
 
 ## Dataset
